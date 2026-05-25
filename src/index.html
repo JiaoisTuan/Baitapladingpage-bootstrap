@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Surface Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 3 -->
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            padding-top: 70px;
+        }
+
+        .hero {
+            background: #f2f2f2;
+            padding: 70px 0;
+        }
+
+        .hero img {
+            max-width: 100%;
+        }
+
+        .section {
+            padding: 50px 0;
+        }
+
+        .footer {
+            background: #f2f2f2;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+    <div class="container">
+
+        <div class="navbar-header">
+            <button type="button"
+                    class="navbar-toggle"
+                    data-toggle="collapse"
+                    data-target="#main-navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+            <a class="navbar-brand" href="#">Microsoft Surface</a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="main-navbar">
+            <ul class="nav navbar-nav">
+                <li class="active"><a href="#">Surface</a></li>
+                <li><a href="#">Computers</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="#">All Microsoft</a></li>
+                <li><a href="#">Search</a></li>
+                <li><a href="#">Cart</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-6">
+                <h1>Surface Pro</h1>
+                <p class="lead">
+                    Laptop productivity. Tablet creativity. Built for work, study,
+                    creativity, and everyday life.
+                </p>
+                <p>
+                    <a class="btn btn-primary btn-lg" href="#">Shop Surface Pro</a>
+                    <a class="btn btn-default btn-lg" href="#">Learn more</a>
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <img src="images/surface-pro.jpg" alt="Surface Pro">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCT CATEGORIES -->
+<section class="section">
+    <div class="container">
+        <div class="text-center">
+            <h2>Explore Surface devices</h2>
+            <p class="lead">Find the right Surface for the way you work and create.</p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-sm-6">
+                <div class="thumbnail">
+                    <img src="images/surface-pro-card.jpg" alt="Surface Pro">
+                    <div class="caption">
+                        <h3>Surface Pro</h3>
+                        <p>Versatile 2-in-1 PCs designed for flexibility and mobility.</p>
+                        <p><a href="#" class="btn btn-primary">Explore Surface Pro</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6">
+                <div class="thumbnail">
+                    <img src="images/surface-laptop-card.jpg" alt="Surface Laptop">
+                    <div class="caption">
+                        <h3>Surface Laptop</h3>
+                        <p>Sleek touchscreen laptops for productivity, school, and work.</p>
+                        <p><a href="#" class="btn btn-primary">Explore Surface Laptop</a></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section" style="background:#f7f7f7;">
+    <div class="container">
+
+        <div class="text-center">
+            <h2>Why choose Surface?</h2>
+            <p class="lead">Performance, portability, and Windows experiences in one device.</p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="panel panel-default">
+                    <div class="panel-body text-center">
+                        <span class="glyphicon glyphicon-flash" aria-hidden="true"></span>
+                        <h3>Fast performance</h3>
+                        <p>Designed to help you work, browse, create, and multitask smoothly.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="panel panel-default">
+                    <div class="panel-body text-center">
+                        <span class="glyphicon glyphicon-time" aria-hidden="true"></span>
+                        <h3>Battery for your day</h3>
+                        <p>Stay productive longer whether you are at home, school, or on the go.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="panel panel-default">
+                    <div class="panel-body text-center">
+                        <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                        <h3>Built for Windows</h3>
+                        <p>Enjoy familiar Windows features, security, apps, and cloud services.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- DEALS CAROUSEL -->
+<section class="section">
+    <div class="container">
+
+        <div class="text-center">
+            <h2>Surface deals</h2>
+            <p class="lead">Featured offers and bundles.</p>
+        </div>
+
+        <div id="deals-carousel" class="carousel slide" data-ride="carousel">
+
+            <ol class="carousel-indicators">
+                <li data-target="#deals-carousel" data-slide-to="0" class="active"></li>
+                <li data-target="#deals-carousel" data-slide-to="1"></li>
+                <li data-target="#deals-carousel" data-slide-to="2"></li>
+            </ol>
+
+            <div class="carousel-inner" role="listbox">
+
+                <div class="item active">
+                    <img src="images/deal-1.jpg" alt="Surface deal 1">
+                    <div class="carousel-caption">
+                        <h3>Save on Surface Pro</h3>
+                        <p>Power and flexibility in a 2-in-1 design.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <img src="images/deal-2.jpg" alt="Surface deal 2">
+                    <div class="carousel-caption">
+                        <h3>Surface Laptop offers</h3>
+                        <p>Elegant design for productivity and everyday use.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <img src="images/deal-3.jpg" alt="Surface accessories">
+                    <div class="carousel-caption">
+                        <h3>Complete your setup</h3>
+                        <p>Keyboards, pens, mice, and accessories.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a class="left carousel-control" href="#deals-carousel" role="button" data-slide="prev">
+                <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </a>
+
+            <a class="right carousel-control" href="#deals-carousel" role="button" data-slide="next">
+                <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- COMPARE CTA -->
+<section class="section">
+    <div class="container">
+        <div class="well text-center">
+            <h2>See which Surface is right for you</h2>
+            <p class="lead">
+                Compare features, form factors, and use cases before choosing your device.
+            </p>
+            <a href="#" class="btn btn-primary btn-lg">Compare devices</a>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="container">
+
+        <div class="text-center">
+            <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="panel-group" id="faq">
+
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <h4 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#faq" href="#faq1">
+                            What is Surface Pro best for?
+                        </a>
+                    </h4>
+                </div>
+                <div id="faq1" class="panel-collapse collapse in">
+                    <div class="panel-body">
+                        Surface Pro is useful when you want one device that can work like a laptop
+                        and also feel like a tablet.
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <h4 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#faq" href="#faq2">
+                            What is Surface Laptop best for?
+                        </a>
+                    </h4>
+                </div>
+                <div id="faq2" class="panel-collapse collapse">
+                    <div class="panel-body">
+                        Surface Laptop is a good fit when you prefer a traditional laptop shape
+                        with a touchscreen and a clean design.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-sm-3">
+                <h4>What's new</h4>
+                <ul class="list-unstyled">
+                    <li><a href="#">Surface Pro</a></li>
+                    <li><a href="#">Surface Laptop</a></li>
+                    <li><a href="#">Surface deals</a></li>
+                </ul>
+            </div>
+
+            <div class="col-sm-3">
+                <h4>Microsoft Store</h4>
+                <ul class="list-unstyled">
+                    <li><a href="#">Account profile</a></li>
+                    <li><a href="#">Order tracking</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+
+            <div class="col-sm-3">
+                <h4>Education</h4>
+                <ul class="list-unstyled">
+                    <li><a href="#">Microsoft in education</a></li>
+                    <li><a href="#">Devices for education</a></li>
+                    <li><a href="#">Deals for students</a></li>
+                </ul>
+            </div>
+
+            <div class="col-sm-3">
+                <h4>Company</h4>
+                <ul class="list-unstyled">
+                    <li><a href="#">About Microsoft</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Contact Microsoft</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+<!-- jQuery + Bootstrap JS -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
